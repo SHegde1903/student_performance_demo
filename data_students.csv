@@ -1,0 +1,11 @@
+student_id,name,department,age,exam1,exam2,final,attendance_percent,avg_assignment_score,lms_activity_count
+S001,Abhay,Computer Science,21,85,88,90,92,87,45
+S002,Amar,Electrical Engineering,22,40,45,42,60,50,20
+S003,Sneha,Mechanical Engineering,20,90,85,88,95,92,50
+S004,Harsha,Civil Engineering,23,50,55,52,70,65,25
+S005,Shashi,Computer Science,21,88,90,91,93,89,48
+S006,Raksha,Electronics,22,30,35,32,55,40,15
+S007,Megha,Information Technology,21,92,95,94,97,96,52
+S008,Veda,Mechanical Engineering,22,76,78,80,87,82,40
+S009,Shridhar,Civil Engineering,20,45,50,48,65,55,18
+S010,Sanidhya,Computer Science,23,89,91,90,94,88,49

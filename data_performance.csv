@@ -1,0 +1,11 @@
+student_id,name,department,age,exam1,exam2,final,attendance_percent,avg_assignment_score,lms_activity_count
+S101,Asha Rao,Computer Science,21,78,82,85,92,88,56
+S102,Rahul Mehta,Information Technology,22,55,60,58,70,62,28
+S103,Neha Singh,Electronics,20,90,88,93,96,90,72
+S104,Kiran Patil,Mechanical,23,40,45,42,58,50,12
+S105,Meera Joshi,Civil,21,67,72,70,85,76,45
+S106,Arjun Kumar,Electrical,22,30,35,33,40,38,8
+S107,Priya Das,Computer Science,20,85,80,88,90,84,68
+S108,Vivek Reddy,Electronics,22,50,55,52,65,58,25
+S109,Sneha Sharma,Information Technology,21,92,95,94,98,92,80
+S110,Rohit Nair,Mechanical,23,48,50,45,60,55,20
